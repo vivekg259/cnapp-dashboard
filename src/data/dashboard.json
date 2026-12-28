@@ -1,0 +1,170 @@
+{
+  "categories": [
+    {
+      "id": "cspm",
+      "name": "CSPM Executive Dashboard",
+      "tabLabel": "CSPM",
+      "widgets": [
+        {
+          "id": "cloud-accounts",
+          "name": "Cloud Accounts",
+          "type": "donut",
+          "total": 2,
+          "totalLabel": "Total",
+          "segments": [
+            {
+              "label": "Connected",
+              "value": 2,
+              "color": "#5468ff"
+            },
+            {
+              "label": "Not Connected",
+              "value": 2,
+              "color": "#dfe6ff"
+            }
+          ]
+        },
+        {
+          "id": "cloud-account-risk",
+          "name": "Cloud Account Risk Assessment",
+          "type": "donut",
+          "total": 9659,
+          "totalLabel": "Total",
+          "segments": [
+            {
+              "label": "Failed",
+              "value": 1689,
+              "color": "#c81e1e"
+            },
+            {
+              "label": "Warning",
+              "value": 681,
+              "color": "#f5c518"
+            },
+            {
+              "label": "Not available",
+              "value": 36,
+              "color": "#c9ced6"
+            },
+            {
+              "label": "Passed",
+              "value": 7253,
+              "color": "#0a9d58"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cwpp",
+      "name": "CWPP Dashboard:",
+      "tabLabel": "CWPP",
+      "widgets": [
+        {
+          "id": "namespace-alerts",
+          "name": "Top 5 Namespace Specific Alerts",
+          "type": "empty",
+          "text": "No Graph data available!"
+        },
+        {
+          "id": "workload-alerts",
+          "name": "Workload Alerts",
+          "type": "empty",
+          "text": "No Graph data available!"
+        }
+      ]
+    },
+    {
+      "id": "registry",
+      "name": "Registry Scan",
+      "tabLabel": "Image",
+      "widgets": [
+        {
+          "id": "image-risk",
+          "name": "Image Risk Assessment",
+          "type": "bar",
+          "headline": "1470",
+          "headlineLabel": "Total Vulnerabilities",
+          "segments": [
+            {
+              "label": "Critical",
+              "value": 9,
+              "color": "#7a1f1a",
+              "width": 2
+            },
+            {
+              "label": "High",
+              "value": 150,
+              "color": "#d92d20",
+              "width": 5
+            },
+            {
+              "label": "Medium",
+              "value": 820,
+              "color": "#f08c2e",
+              "width": 42
+            },
+            {
+              "label": "Low",
+              "value": 489,
+              "color": "#f5c518",
+              "width": 49
+            },
+            {
+              "label": "None",
+              "value": 2,
+              "color": "#c9ced6",
+              "width": 2
+            }
+          ]
+        },
+        {
+          "id": "image-security",
+          "name": "Image Security Issues",
+          "type": "bar",
+          "headline": "2",
+          "headlineLabel": "Total Images",
+          "segments": [
+            {
+              "label": "Critical",
+              "value": 2,
+              "color": "#7a1f1a",
+              "width": 24
+            },
+            {
+              "label": "High",
+              "value": 2,
+              "color": "#d92d20",
+              "width": 24
+            },
+            {
+              "label": "Medium",
+              "value": 2,
+              "color": "#f08c2e",
+              "width": 24
+            },
+            {
+              "label": "Low",
+              "value": 1,
+              "color": "#f5c518",
+              "width": 15
+            },
+            {
+              "label": "None",
+              "value": 1,
+              "color": "#c9ced6",
+              "width": 13
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ticket",
+      "name": "Ticket",
+      "tabLabel": "Ticket",
+      "hiddenWhenEmpty": true,
+      "widgets": []
+    }
+  ]
+}
